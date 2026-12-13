@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+build/
+dist/
+
+# pytest and browser artifacts
+.pytest_cache/
+.coverage*
+htmlcov/
+pytest_reports/
+screenshots/
+allure-results/
+allure-report/
+test-results/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
